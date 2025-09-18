@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="mainContainer">
+        <div id="formContainer">
+            <form>
+                <div id="topContainer" style="width: 100%; height: 20vh; background-color: red;">
+                    <h1 align="center">Currency Converter</h1><br>
+                    <label>Enter Amount</label><br>
+                    <input type="number" id="in">
+                </div>
+                <div id="centerContainer" >
+                    <div id="from">
+                        dropdown
+                    </div>
+                    icon
+                    <div id="to">
+                        dropdown
+                    </div>
+                </div>
+                <div id="bottomContainer">
+                    <div style="display: flex; flex-direction: row; width:90%;"><p id="toChange">1 INR</p> = <p id="fromChange">100 USD</p></div>
+                    <button id="btn">Get Exchange Rate</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
